@@ -4,15 +4,25 @@ class Autocode < Formula
 
   desc "Runs your coding agent and won't say done without evidence"
   homepage "https://github.com/charlieanna/autocode"
-  url "https://files.pythonhosted.org/packages/b4/d2/4c1624603b09785879713b29568952820db7da85d673694bf1ff20ecabc9/autocode_supervisor-0.8.2.tar.gz"
-  sha256 "347743fe1695b4e83bd5d3c3ab4373379dbb8b7d36d7d0395af0918d22495a53"
+  url "https://files.pythonhosted.org/packages/0e/b5/0886976ac8bbd0837a2fb7c9e528ee8b5caa393bce36eb4344ecb16423e7/autocode_supervisor-0.11.0.tar.gz"
+  sha256 "e680bb0b403922868ad355dcc2d5c278b26f6e64c5538a364f172a3ecd864028"
   license "Apache-2.0"
 
   depends_on "python@3.13"
+  on_macos do
+    depends_on "bash"
+  end
 
   resource "psutil" do
     url "https://files.pythonhosted.org/packages/aa/c6/d1ddf4abb55e93cebc4f2ed8b5d6dbad109ecb8d63748dd2b20ab5e57ebe/psutil-7.2.2.tar.gz"
     sha256 "0746f5f8d406af344fd547f1c8daa5f5c33dbc293bb8d6a16d80b4bb88f59372"
+  end
+
+  on_linux do
+    resource "mfusepy" do
+      url "https://files.pythonhosted.org/packages/91/47/746287c8962274f73ee25edb3840d80899464bfffbe2c435424c2d60a071/mfusepy-3.1.1.tar.gz"
+      sha256 "338ece54513d7d1a5e9492837679a0c7432ecf96a03490a2683a1ce1d19570e1"
+    end
   end
 
   def install
