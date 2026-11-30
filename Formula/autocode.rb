@@ -4,8 +4,8 @@ class Autocode < Formula
 
   desc "Runs your coding agent and won't say done without evidence"
   homepage "https://github.com/charlieanna/autocode"
-  url "https://files.pythonhosted.org/packages/0e/b5/0886976ac8bbd0837a2fb7c9e528ee8b5caa393bce36eb4344ecb16423e7/autocode_supervisor-0.11.0.tar.gz"
-  sha256 "e680bb0b403922868ad355dcc2d5c278b26f6e64c5538a364f172a3ecd864028"
+  url "https://files.pythonhosted.org/packages/f7/05/b2205ed5486ee8dc3e90bc382f4d5cb604a3421244489f61c438c2865d0a/autocode_supervisor-0.11.1.tar.gz"
+  sha256 "d96206bed798a76ee64009ae869c82080f567478e354d357dbf373aa20f17b36"
   license "Apache-2.0"
 
   depends_on "python@3.13"
